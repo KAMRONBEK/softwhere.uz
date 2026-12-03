@@ -77,6 +77,7 @@ Direct pointers to each subsystem's doc and key code:
 | Estimator | `docs/estimator.md` | `src/modules/estimator/**` |
 | CI workflows | `docs/ci-workflows.md` | `.github/workflows/*` |
 | Portfolio videos (Remotion) | `docs/portfolio-videos.md` | `video/` (separate package, excluded from the Next build), `public/videos/*` |
+| Instagram (Claude in Chrome) | `docs/instagram-automation.md` | skill `.claude/skills/instagram-manager/SKILL.md` — owner's Chrome only, owner approves every public action |
 | Deployment / SEO / MCP / testing | `docs/deployment.md`, `docs/seo.md`, `docs/mcp.md`, `docs/testing/` | — |
 
 ## Warnings

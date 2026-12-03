@@ -11,6 +11,7 @@ Claude Code loads every skill in this folder automatically, locally and in Claud
 | `softwhere-social`   | LinkedIn and X posts, short-video scripts and content calendars. Add real posts to `softwhere-social/references/voice-samples.md` so it matches your voice.                                                                                                 |
 | `social-video`       | Renders social videos (MP4) with free tools: a beat-synced 30-second hype reel with original synthesised music and effects, a calmer explainer, and optional AI voice-over.                                                                                 |
 | `portfolio-capture`  | Portfolio media from a project's code: scripted recordings of websites (Playwright) and mobile apps (Maestro), framed in a phone or browser, with captions, blur boxes, optional AI voice-over and framed stills. Starts with a check of what may be shown. |
+| `instagram-manager`  | Runs the business Instagram (softwhere_uz) through the owner's Chrome with the Claude in Chrome extension: posts and schedules reels, replies to comments and DMs, edits the profile, reads insights. Owner approves every public action.                   |
 
 ## Using the business skills outside this repo
 
