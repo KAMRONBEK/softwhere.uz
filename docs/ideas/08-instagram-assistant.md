@@ -1,5 +1,7 @@
 # Idea: Claude on SoftWhere's Instagram (DMs, comments, posting)
 
+> **Update 2026-11-25:** posting is now decided and documented in [../instagram-automation.md](../instagram-automation.md): Claude posts 1–2 times a week through the owner's own Chrome (Claude in Chrome extension) with owner approval per post, which replaces the "never a browser agent" line below for low-volume posting. Re-checked API facts there also correct this page: carousels take up to 20 items, the API can set the AI label (`is_ai_generated`, Jun 2026), and delete works only with the Facebook Login variant. The DM-assistant plan below is unchanged.
+>
 > **Status:** idea, not built. Researched 2026-09-24. Meta's developer pages could not be opened from the research sandbox, so API limits and policy wording below come from dated secondary sources. Check each against developers.facebook.com with a real token before building.
 
 ## Short answer
